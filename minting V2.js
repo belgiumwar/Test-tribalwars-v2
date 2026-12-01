@@ -332,7 +332,7 @@ if (window.location.href.indexOf(`&screen=overview_villages&mode=prod&page=-1&gr
             <input id="mintingBalancer_maximumDistanceMerchant" type="number" value="${settings.maximumDistanceMerchant}" min="0" max="20" step="1">
             <br><br>
             Minimal Resource To Send
-            <input id="mintingBalancer_minimumToSend" type="number" value="${settings.minimumToSend}" min="0"><br><br>
+            <input id="mintingBalancer_minimumToSend" type="number" value="${settings.minimumResourceToSend}" min="0"><br><br>
             Balancing method:
             <input id="mintingBalancer_methodTwDefault" data-method="default" name="mintingBalancer_method" type="radio"> TW Default
             <input id="mintingBalancer_methodCoin" data-method="coin" name="mintingBalancer_method" type="radio"> Coin
