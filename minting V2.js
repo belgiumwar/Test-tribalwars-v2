@@ -281,6 +281,8 @@ if (window.location.href.indexOf(`&screen=overview_villages&mode=prod&page=-1&gr
 
     const loadSettings = () => {
         settings = $.extend(true, settings, JSON.parse(localStorage.getItem('mintingBalancer_settings')));
+        const parsedMin = parseInt(settings.minimumResourceToSend, 10);
+        settings.minimumResourceToSend = Number.isFinite(parsedMin) && parsedMin >= 0 ? parsedMin : 5000;
         if (settings.mintingVillages[groupToBalance] === undefined) settings.mintingVillages[groupToBalance] = {};
         localStorage.setItem('mintingBalancer_settings', JSON.stringify(settings));
     };
