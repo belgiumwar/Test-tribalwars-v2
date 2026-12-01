@@ -289,7 +289,7 @@ if (window.location.href.indexOf(`&screen=overview_villages&mode=prod&page=-1&gr
         settings.mintingVillages[groupToBalance] = $('#mintingBalancer_village').val().toCoord(true);
         settings.margin = parseFloat($('#mintingBalancer_margin').val());
         settings.maximumDistanceMerchant = parseInt($('#mintingBalancer_maximumDistanceMerchant').val());
-        settings.minimumResourceToSend = parseInt($('#mintingBalancer_minimumToSend').val());
+        settings.minimumResourceToSend = parseInt($('#mintingBalancer_minimumToSend').val(), 10) || 5000;
         settings.balancingMethod = $('input[name="mintingBalancer_method"]:checked').data('method');
         settings.balanceResourcesToAveragePerNextGroup = $('#mintingBalancer_balanceToAvgNextGroup').is(':checked');
         localStorage.setItem('mintingBalancer_settings', JSON.stringify(settings));
